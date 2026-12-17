@@ -100,7 +100,7 @@ The repository includes:
 <a id="-versao-em-portugues"></a>
 
 # Sistema de Gerenciamento de Vídeos para E-commerce
-## Sobre o Projeto
+### Sobre o Projeto
 
 Repositório oficial do projeto desenvolvido para o **Challenge Melhores Compras**, como parte do programa acadêmico da **FIAP**.
 
