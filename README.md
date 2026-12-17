@@ -100,8 +100,6 @@ The repository includes:
 <a id="-versao-em-portugues"></a>
 
 # Sistema de Gerenciamento de Vídeos para E-commerce
-### Modelagem de Banco de Dados Relacional
-
 ## Sobre o Projeto
 
 Repositório oficial do projeto desenvolvido para o **Challenge Melhores Compras**, como parte do programa acadêmico da **FIAP**.
