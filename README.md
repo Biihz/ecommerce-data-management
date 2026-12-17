@@ -8,13 +8,9 @@
 <a id="-english-version"></a>
 
 # E-commerce Video Management System
-### Relational Database Design
-
-## About the Project
+### About the Project
 
 Official repository of the project developed for the **Melhores Compras Challenge**, as part of **FIAP's academic program**.
-
-The project consists of two main components:
 
 - **Relational Database & Video Management (SGV):** design and implementation of a relational database for managing products, videos, classifications, views, and customer service operations.
 - **Customer Satisfaction Classification:** Python desktop application built with PySide6 to classify customer service evaluation scores.
@@ -27,19 +23,6 @@ The project consists of two main components:
 - Manage customer service tickets, categories, statuses, and interactions.
 - Apply database constraints to ensure data integrity and consistency.
 - Develop a graphical application for customer satisfaction classification.
-
-## Repository Structure
-
-```text
-ecommerce-video-management-system/
-├── Melhores_Compras_MER_Logico.pdf
-├── Melhores_Compras_MER_Físico.pdf
-├── Evidencia_Teste_Melhores_Compras.pdf
-├── Script_DDL_Melhores_Compras.sql
-├── Codigo_Nivel_Atendimento_SAC_Melhores_Compras.py
-├── Evidencia_Teste_Nivel_Atendimento_SAC_Melhores_Compras.pdf
-└── README.md
-```
 
 ## 1. Relational Database & Video Management (SGV)
 
@@ -93,35 +76,6 @@ A desktop application developed with **Python and PySide6**, featuring a graphic
 
 The application also handles invalid inputs and scores outside the accepted range.
 
-## How to Run
-
-**1. Clone the repository:**
-
-```bash
-git clone https://github.com/Biihz/ecommerce-video-management-system.git
-cd ecommerce-video-management-system
-```
-
-**2. Create a database in PostgreSQL and execute the DDL script:**
-
-```bash
-psql -U postgres -d your_database -f Script_DDL_Melhores_Compras.sql
-```
-
-Alternatively, execute the SQL file directly through your preferred database client.
-
-**3. Install the Python dependency:**
-
-```bash
-pip install PySide6
-```
-
-**4. Run the application:**
-
-```bash
-python Codigo_Nivel_Atendimento_SAC_Melhores_Compras.py
-```
-
 ## Technologies Used
 
 | Category | Technology |
@@ -131,7 +85,6 @@ python Codigo_Nivel_Atendimento_SAC_Melhores_Compras.py
 | Database | PostgreSQL |
 | Database Language | SQL (DDL) |
 | Data Modeling | Relational Modeling (MER) |
-| Database Constraints | PK, FK, UNIQUE, CHECK, NOT NULL |
 | Documentation | PDF |
 
 ## Documentation
@@ -153,8 +106,6 @@ The repository includes:
 
 Repositório oficial do projeto desenvolvido para o **Challenge Melhores Compras**, como parte do programa acadêmico da **FIAP**.
 
-O projeto é composto por dois módulos principais:
-
 - **Banco de Dados Relacional e SGV:** modelagem e implementação de um banco de dados relacional para gerenciamento de produtos, vídeos, classificações, visualizações e operações de atendimento ao cliente.
 - **Classificação de Satisfação do Cliente:** aplicação desktop desenvolvida em Python com PySide6 para classificar notas de avaliação do atendimento.
 
@@ -166,19 +117,6 @@ O projeto é composto por dois módulos principais:
 - Gerenciar chamados, categorias, status e interações do SAC.
 - Aplicar restrições para garantir a integridade e consistência dos dados.
 - Desenvolver uma aplicação gráfica para classificação da satisfação do cliente.
-
-## Estrutura do Repositório
-
-```text
-ecommerce-video-management-system/
-├── Melhores_Compras_MER_Logico.pdf
-├── Melhores_Compras_MER_Físico.pdf
-├── Evidencia_Teste_Melhores_Compras.pdf
-├── Script_DDL_Melhores_Compras.sql
-├── Codigo_Nivel_Atendimento_SAC_Melhores_Compras.py
-├── Evidencia_Teste_Nivel_Atendimento_SAC_Melhores_Compras.pdf
-└── README.md
-```
 
 ## 1. Banco de Dados Relacional e SGV
 
@@ -232,35 +170,6 @@ Aplicação desktop desenvolvida com **Python e PySide6**, contendo uma interfac
 
 A aplicação também trata entradas inválidas e valores fora do intervalo permitido.
 
-## Como Executar
-
-**1. Clone o repositório:**
-
-```bash
-git clone https://github.com/Biihz/ecommerce-video-management-system.git
-cd ecommerce-video-management-system
-```
-
-**2. Crie um banco de dados no PostgreSQL e execute o script DDL:**
-
-```bash
-psql -U postgres -d seu_banco -f Script_DDL_Melhores_Compras.sql
-```
-
-Também é possível executar o arquivo SQL diretamente pela ferramenta de gerenciamento de banco de dados de sua preferência.
-
-**3. Instale a dependência Python:**
-
-```bash
-pip install PySide6
-```
-
-**4. Execute a aplicação:**
-
-```bash
-python Codigo_Nivel_Atendimento_SAC_Melhores_Compras.py
-```
-
 ## Tecnologias Utilizadas
 
 | Categoria | Tecnologia |
@@ -270,7 +179,6 @@ python Codigo_Nivel_Atendimento_SAC_Melhores_Compras.py
 | Banco de Dados | PostgreSQL |
 | Linguagem de Banco de Dados | SQL (DDL) |
 | Modelagem de Dados | Modelagem Relacional (MER) |
-| Restrições do Banco | PK, FK, UNIQUE, CHECK, NOT NULL |
 | Documentação | PDF |
 
 ## Documentação
